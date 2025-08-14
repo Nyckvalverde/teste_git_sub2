@@ -1,0 +1,5 @@
+#Arquivos a serem ignorados 
+retomar_em.txt
+
+#Pastas que serão ignoradas
+/nova_pasta
